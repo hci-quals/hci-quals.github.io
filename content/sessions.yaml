@@ -257,6 +257,7 @@ minutes:
   shneiderman-maes-2026: 30
   yao-2023: 45
   jones-2026: 45
+  meng-2025: 45
   carter-2017: 45
 sessions:
   augmentation:
@@ -297,6 +298,7 @@ sessions:
     instantiations:
     - yao-2023
     - jones-2026
+    - meng-2025
     - tankelevitch-2024
     - carter-2017
     - satyanarayan-2024

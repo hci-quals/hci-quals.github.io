@@ -144,6 +144,18 @@ readings:
     urlKind: arxiv
     doi: null
     verified: true
+  - id: meng-2025
+    citation: "Meng and Jackson, “What You See Is What It Does: A Structural Pattern for Legible Software,” Onward! 2025"
+    authors: "Meng and Jackson"
+    title: "What You See Is What It Does: A Structural Pattern for Legible Software"
+    venue: "Onward! 2025"
+    year: 2025
+    tag: Modern
+    description: "Meng and Jackson propose structuring software as independent concepts plus synchronizations, so code corresponds more directly to observed behavior and components can be changed without breaking others. A DSL expresses those synchronizations declaratively."
+    url: "https://arxiv.org/abs/2508.14511"
+    urlKind: arxiv
+    doi: "10.1145/3759429.3762628"
+    verified: true
 ---
 
 ## Abstract
