@@ -259,6 +259,11 @@ minutes:
   jones-2026: 45
   meng-2025: 45
   carter-2017: 45
+  baker-2009: 60
+  ho-2022: 45
+  shaikh-2025: 45
+  shaikh-2026: 45
+  zhu-2026: 45
 sessions:
   augmentation:
   - theme: Founding visions of human–computer partnership
@@ -304,6 +309,16 @@ sessions:
     - satyanarayan-2024
     fixed: true
   models:
+  - theme: Inferring goals and plans from behaviour
+    ideas:
+    - marr-1982
+    - baker-2009
+    instantiations:
+    - ho-2022
+    - shaikh-2025
+    - shaikh-2026
+    - zhu-2026
+    fixed: true
   - theme: Movement and text entry are lawful
     ideas:
     - fitts-1954
@@ -315,11 +330,10 @@ sessions:
     - palin-2019
   - theme: The model human processor and its successors
     ideas:
-    - marr-1982
     - card-1983
+    - gershman-2015
     instantiations:
     - card-1978
-    - gershman-2015
     - oulasvirta-2022
   - theme: Can models stand in for people?
     ideas:

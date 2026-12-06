@@ -29,6 +29,8 @@ idea:
   - winner-1980
   - cross-1982
   - marr-1982
+  - baker-2009
+  - gershman-2015
   - bainbridge-1983
   - card-1983
   - gentner-1983
@@ -164,7 +166,6 @@ idea:
   - bender-2021
   - bommasani-2021
   - bai-2022
-  - ho-2022
   - wei-2022
   - wu-2022
   - argyle-2023
@@ -265,7 +266,6 @@ instantiation:
   - olson-2014-b
   - retelny-2014
   - eslami-2015
-  - gershman-2015
   - kulesza-2015
   - open-2015
   - dell-2016
@@ -327,6 +327,10 @@ instantiation:
   - kapoor-2024
   - shneiderman-maes-2026
   - jones-2026
+  - ho-2022
+  - shaikh-2025
+  - shaikh-2026
+  - zhu-2026
   - carter-2017
   - yao-2023
   - satyanarayan-2024

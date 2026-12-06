@@ -21,7 +21,8 @@ ideas:
     problem: Do these models need to know internal mechanisms?
     readings: [fitts-1954, card-1978, card-1983, mackenzie-1992, accot-1997, zhai-2003, bi-2013, palin-2019, card-1991,
       marr-1982, anderson-1990, gallistel-1990, gershman-2015, lieder-2020, oulasvirta-2022,
-      binz-2023, park-2023, argyle-2023, dillion-2023, hamalainen-2023, agnew-2024]
+      binz-2023, park-2023, argyle-2023, dillion-2023, hamalainen-2023, agnew-2024,
+      baker-2009, ho-2022, shaikh-2025, shaikh-2026, zhu-2026]
 
   - id: sensemaking
     name: Sensemaking

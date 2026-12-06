@@ -84,6 +84,42 @@ readings:
     urlKind: open
     doi: "10.1038/s41586-023-06647-8"
     verified: true
+  - id: shaikh-2025
+    citation: "Shaikh et al., “Creating General User Models from Computer Use,” UIST, 2025"
+    authors: "Shaikh et al."
+    title: "Creating General User Models from Computer Use"
+    venue: "UIST"
+    year: 2025
+    tag: Modern
+    description: "Shaikh and colleagues build a general user model that turns raw observations of computer use, such as screenshots, into confidence-weighted propositions about what a person knows and prefers. A proactive assistant built on the model, Gumbo, suggests and carries out actions for the user."
+    url: "https://arxiv.org/abs/2505.10831"
+    urlKind: arxiv
+    doi: null
+    verified: true
+  - id: shaikh-2026
+    citation: "Shaikh et al., “Learning Next Action Predictors from Human-Computer Interaction,” preprint, 2026"
+    authors: "Shaikh et al."
+    title: "Learning Next Action Predictors from Human-Computer Interaction"
+    venue: "arXiv"
+    year: 2026
+    tag: Modern
+    description: "Shaikh and colleagues predict a person's next action from their long history of screenshots and clicks. Their model, LongNAP, combines learning in its weights with retrieval of past behaviour in context, and is trained with policy-gradient reinforcement learning on longitudinal computer-use data."
+    url: "https://arxiv.org/abs/2603.05923"
+    urlKind: arxiv
+    doi: null
+    verified: true
+  - id: zhu-2026
+    citation: "Zhu et al., “Using Reinforcement Learning to Train Large Language Models to Explain Human Decisions,” ICLR, 2026"
+    authors: "Zhu, Xie, Arumugam, Wilson and Griffiths"
+    title: "Using Reinforcement Learning to Train Large Language Models to Explain Human Decisions"
+    venue: "ICLR"
+    year: 2026
+    tag: Modern
+    description: "Zhu and colleagues train a language model with outcome-based reinforcement learning to write out reasoning that explains people's risky choices. The model both predicts human decisions well and produces explanations of them, which supervised fine-tuning does not."
+    url: "https://arxiv.org/abs/2505.11614"
+    urlKind: arxiv
+    doi: null
+    verified: true
 ---
 
 ## Abstract

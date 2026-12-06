@@ -24,6 +24,18 @@ readings:
     urlKind: pdf
     doi: null
     verified: true
+  - id: baker-2009
+    citation: "Baker, Saxe and Tenenbaum, “Action Understanding as Inverse Planning,” Cognition, 2009"
+    authors: "Baker, Saxe and Tenenbaum"
+    title: "Action Understanding as Inverse Planning"
+    venue: "Cognition"
+    year: 2009
+    tag: Added
+    description: "Baker, Saxe, and Tenenbaum model how people infer others' goals by inverting a model of rational planning: people assume an agent acts efficiently toward its goal and use Bayesian inference to work back from actions to goals. In three experiments with agents moving through simple mazes, the model predicts people's goal judgments."
+    url: "https://dspace.mit.edu/bitstream/1721.1/60852/1/Saxe_Action%20understanding.pdf"
+    urlKind: pdf
+    doi: "10.1016/j.cognition.2009.07.005"
+    verified: true
   - id: gallistel-1990
     citation: "Gallistel, The Organization of Learning, 1990, ch. 2, “Representations”"
     authors: "Gallistel"
